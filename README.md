@@ -19,7 +19,13 @@ See [`training/v4/REPORT.md`](training/v4/REPORT.md) for the full training metho
 
 ## Desktop App (Electron)
 
-Prebuilt installers for **Windows (`.exe`)** and **macOS (`.dmg`)** are available on **GitHub Releases**. No Python installation is required — the desktop app runs completely offline using ONNX Runtime (`model/avocado_indonesia_v4.onnx`) and stores scan history in a local SQLite database.
+Prebuilt installers for **Windows (`.exe`)** and **macOS (`.dmg` / `.zip`)** are available on **GitHub Releases**. No Python installation is required — the desktop app runs completely offline using ONNX Runtime (`model/avocado_indonesia_v4.onnx`) and stores scan history in a local SQLite database.
+
+> **macOS first launch:** Releases built without an Apple Developer ID certificate are ad-hoc signed, so macOS Gatekeeper may show *"Alpukat Scan.app is damaged and can't be opened"* when downloaded via a browser. Move **Alpukat Scan.app** to **Applications** and clear the download quarantine attribute once in Terminal:
+>
+> ```bash
+> xattr -cr "/Applications/Alpukat Scan.app"
+> ```
 
 ### Run or build locally
 

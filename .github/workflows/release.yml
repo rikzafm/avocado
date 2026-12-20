@@ -51,7 +51,12 @@ jobs:
         if: matrix.platform == 'macos'
         working-directory: electron
         env:
-          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+          CSC_IDENTITY_AUTO_DISCOVERY: ${{ secrets.CSC_LINK != '' && 'true' || 'false' }}
+          CSC_LINK: ${{ secrets.CSC_LINK }}
+          CSC_KEY_PASSWORD: ${{ secrets.CSC_KEY_PASSWORD }}
+          APPLE_ID: ${{ secrets.APPLE_ID }}
+          APPLE_APP_SPECIFIC_PASSWORD: ${{ secrets.APPLE_APP_SPECIFIC_PASSWORD }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
         run: npx electron-builder --mac --arm64 --publish never
 
       - name: List built artifacts
@@ -95,7 +100,13 @@ jobs:
               --notes "Desktop release of **Alpukat Scan** powered by the **V4 EfficientNetV2B2 (Track 2 Multi-Roboflow Soup)** model.
 
           ### Highlights
-          - Offline desktop app for Windows (\`.exe\`) and macOS (\`.dmg\`) — no Python installation required.
+          - Offline desktop app for Windows (\`.exe\`) and macOS (\`.dmg\` / \`.zip\`) — no Python installation required.
           - Upgraded V4 EfficientNetV2B2 model (87.78% official test set, 96.97%–100% external holdout accuracy, +10.4% Matang recall).
-          - Local SQLite scan history with preview images and label corrections."
+          - Local SQLite scan history with preview images and label corrections.
+
+          ### macOS Note
+          This build is ad-hoc signed (not notarized with a paid Apple Developer ID). If macOS shows *\"Alpukat Scan.app is damaged and can't be opened\"* after downloading from a browser, drag **Alpukat Scan.app** to **Applications** and run once in Terminal:
+          \`\`\`bash
+          xattr -cr \"/Applications/Alpukat Scan.app\"
+          \`\`\`"
           fi
