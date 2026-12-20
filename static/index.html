@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Alpukat Scan – Cek Kematangan Alpukat</title>
+<meta name="description" content="Aplikasi web untuk mengecek kematangan alpukat Hass dari foto. Pengguna mengunggah atau memotret alpukat, lalu halaman menampilkan kelas mentah, matang, atau terlalu matang beserta persentase keyakinan dan saran. Tampilan hijau lembut seperti aplikasi scan buah; juga dikenal sebagai klasifikasi kematangan alpukat.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#EEF4E8;--card:#fff;--ink:#1B2A21;--mut:#44574B;--brand:#2D5A3D;--on-brand:#fff;--line:#cfd9c8;--soft:#f6faf2;--drop:#B7DC8F;
+--mentah:#8DB04A;--matang:#4A2C5A;--terlalu:#B5472F;--on-mentah:#1B2A21;--on-matang:#fff;--on-terlalu:#fff;--photo:#1B2A21;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101a14;--card:#1a2a20;--ink:#e8f0e6;--mut:#a9bbae;--brand:#8DB04A;--on-brand:#1B2A21;--line:#2f4536;--soft:#15231b;--drop:#4f6b34;--mentah:#8DB04A;--matang:#A583C2;--terlalu:#E0735A;--on-matang:#1B2A21;--on-terlalu:#1B2A21;--photo:#0b120e}}
+:root[data-theme="dark"]{--bg:#101a14;--card:#1a2a20;--ink:#e8f0e6;--mut:#a9bbae;--brand:#8DB04A;--on-brand:#1B2A21;--line:#2f4536;--soft:#15231b;--drop:#4f6b34;--mentah:#8DB04A;--matang:#A583C2;--terlalu:#E0735A;--on-matang:#1B2A21;--on-terlalu:#1B2A21;--photo:#0b120e}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5}
+header{display:flex;align-items:center;gap:10px;padding:16px clamp(16px,5vw,48px);background:var(--card);border-bottom:1px solid var(--line);font-weight:700;font-size:20px;color:var(--brand)}
+main{max-width:1000px;margin:0 auto;padding:40px clamp(16px,5vw,32px) 24px}
+h1{margin:0 0 8px;font-size:clamp(26px,4vw,34px);color:var(--brand);text-align:center}
+.lead{margin:0 0 28px;text-align:center;color:var(--mut)}
+.drop{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;max-width:720px;min-height:320px;margin:0 auto;padding:24px;background:var(--card);border:3px dashed var(--drop);border-radius:24px;cursor:pointer;text-align:center;transition:background .2s,border-color .2s}
+.drop:hover,.drop.over,.drop:focus-visible{border-color:var(--brand);outline:none}
+.drop.over{background:var(--soft)}
+.drop b{font-size:18px}.drop small{color:var(--mut)}
+.row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:20px}
+button{font:inherit;cursor:pointer}
+.btn{min-width:200px;height:52px;padding:0 20px;border-radius:14px;font-size:16px;font-weight:700;border:2px solid var(--brand);background:var(--brand);color:var(--on-brand)}
+.btn.alt{background:transparent;color:var(--brand)}
+.btn:focus-visible,.link:focus-visible{outline:3px solid var(--mentah);outline-offset:2px}
+.hint{margin:14px 0 0;text-align:center;font-size:14px;color:var(--mut)}
+.err{margin:14px auto 0;max-width:720px;text-align:center;color:var(--terlalu);font-weight:600}
+.busy{display:flex;flex-direction:column;align-items:center;gap:14px;padding:80px 0;color:var(--mut)}
+.spin{width:36px;height:36px;border-radius:50%;border:4px solid var(--line);border-top-color:var(--brand);animation:s .8s linear infinite}
+@keyframes s{to{transform:rotate(360deg)}}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.photo{aspect-ratio:1/1;max-height:480px;width:100%;border-radius:20px;background:var(--photo);overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+.chip{display:inline-block;padding:6px 18px;border-radius:99px;font-size:24px;font-weight:700}
+.bar{display:grid;grid-template-columns:110px 1fr 48px;align-items:center;gap:10px;margin:10px 0;font-size:15px}
+.track{height:12px;border-radius:6px;background:var(--card);border:1px solid var(--line);overflow:hidden}
+.fill{height:100%;width:0;border-radius:6px;transition:width .7s ease}
+.tip{margin:20px 0;padding:14px 16px;background:var(--card);border-radius:14px;border:1px solid var(--line)}
+.link{border:0;background:none;padding:6px 0;color:var(--brand);font-weight:600;text-decoration:underline}
+.koreksi{margin-top:10px;padding:14px 16px;background:var(--soft);border:1px solid var(--line);border-radius:14px}
+.koreksi .row{justify-content:flex-start;margin-top:10px}
+.koreksi .btn{min-width:0;height:40px;font-size:14px;border-radius:99px}
+.note{max-width:720px;margin:36px auto 0;font-size:13px;color:var(--mut);text-align:center}
+[hidden]{display:none!important}
+@media (max-width:760px){.res{grid-template-columns:1fr;gap:24px}.photo{max-height:340px}}
+@media (prefers-reduced-motion:reduce){.fill,.drop{transition:none}.spin{animation-duration:2s}}
+</style><link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header><svg width="24" height="30" viewBox="0 0 120 150" aria-hidden="true"><path d="M60 8C84 8 104 50 104 92c0 32-20 50-44 50S16 124 16 92C16 50 36 8 60 8Z" fill="var(--matang)"/><ellipse cx="44" cy="60" rx="9" ry="22" fill="#fff" opacity=".3" transform="rotate(12 44 60)"/></svg>Alpukat Scan<nav><button id="home">Scan</button><button id="history">Riwayat</button></nav></header>
+<main>
+<section id="up">
+<h1>Scan Kematangan Alpukat</h1>
+<p class="lead">Pilih satu atau beberapa foto. Gunakan satu alpukat Hass per foto.</p>
+<div class="drop" id="drop" role="button" tabindex="0" aria-label="Pilih atau tarik foto alpukat ke sini">
+<svg width="72" height="90" viewBox="0 0 120 150" aria-hidden="true"><path d="M60 8C84 8 104 50 104 92c0 32-20 50-44 50S16 124 16 92C16 50 36 8 60 8Z" fill="var(--matang)"/><ellipse cx="44" cy="60" rx="9" ry="22" fill="#fff" opacity=".3" transform="rotate(12 44 60)"/></svg>
+<b>Tarik satu atau beberapa foto ke sini</b><small>atau klik untuk memilih · JPG, PNG, atau WebP, hingga 10 MB per foto</small></div>
+<div class="row"><button class="btn" id="cam" type="button">Ambil Foto</button><button class="btn alt" id="gal" type="button">Pilih dari Galeri</button></div>
+<p class="hint">Cahaya cukup dan latar polos untuk hasil terbaik</p>
+<p class="err" id="err" role="alert" hidden></p>
+<input type="file" id="fcam" accept="image/*" capture="environment" hidden>
+<input type="file" id="fgal" multiple accept="image/jpeg,image/png,image/webp" hidden>
+<div id="queue" hidden>
+<div class="top"><b id="count"></b><button class="link" id="clear">Kosongkan</button></div>
+<div id="files"></div><div class="row"><button class="btn" id="start"></button></div></div></section>
+
+<section id="busy" class="busy" hidden aria-live="polite">
+<div class="spin"></div><b id="status"></b><progress id="progress"></progress>
+<span id="current"></span></section>
+<section id="out" hidden>
+<div class="top"><h1 id="title" tabindex="-1"></h1><button class="btn alt compact" id="again">Scan Lagi</button></div>
+<p id="summary" role="status"></p><div id="results"></div>
+<div id="pager" class="row" hidden><button class="link" id="prev">Sebelumnya</button><span id="page"></span><button class="link" id="next">Berikutnya</button></div>
+</section>
+<p class="note">MobileNetV3Large · FP16 + TTA<br>Foto diproses di server lokal. Riwayat menyimpan pratinjau dan hasil di komputer ini. Anda dapat menghapusnya kapan saja.</p>
+</main>
+<template id="card">
+<article>
+<div class="top"><strong class="name"></strong><button class="link delete">Hapus</button></div>
+<div class="res"><div class="photo"><img loading="lazy" alt="Foto alpukat"></div>
+<div><div class="top"><span class="chip"></span><span>Keyakinan <b class="confidence"></b></span></div>
+<div class="bars"></div><div class="tip"></div>
+<small class="feedback"></small>
+<details><summary class="link">Label salah? Koreksi</summary><div class="koreksi">Pilih kelas yang benar:<div class="row options"></div></div></details>
+</div></div><p class="err" role="alert"></p>
+</article>
+</template>
+<script src="/static/app.js"></script></body></html>

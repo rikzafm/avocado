@@ -1,0 +1,42 @@
+const {JSDOM}=require('jsdom'),fs=require('fs'),assert=require('assert/strict');
+(async()=>{
+ const url='http://127.0.0.1:'+process.argv[2]+'/',dir=process.argv[3]+'/';
+ const dom=new JSDOM(await (await fetch(url)).text(),{url,runScripts:'outside-only'});
+ const w=dom.window,d=w.document,$=id=>d.getElementById(id);
+ w.scrollTo=()=>{};w.HTMLElement.prototype.scrollIntoView=()=>{};
+ w.URL.createObjectURL=URL.createObjectURL;w.URL.revokeObjectURL=URL.revokeObjectURL;
+ w.confirm=()=>true;w.FormData=FormData;w.fetch=(path,opts)=>fetch(new URL(path,url),opts);
+ w.eval(await (await fetch(url+'static/app.js')).text());
+ const files=JSON.parse(fs.readFileSync(dir+'names.json')).map((n,i)=>new File([fs.readFileSync(dir+i+'.jpg')],n,{type:'image/jpeg'}));
+ Object.defineProperty($('fgal'),'files',{value:files});
+ $('fgal').onchange();assert.equal($('files').children.length,90);
+ console.time('batch');await $('start').onclick();console.timeEnd('batch');
+ console.log($('summary').textContent);
+ const history=async()=> (await (await fetch(url+'api/history')).json()).items;
+ const groups=await history();assert.equal(groups.length,1);
+ const scans=groups[0].scans;assert.equal(scans.length,90);
+ fs.writeFileSync(dir+'results.json',JSON.stringify(scans));
+ const cards=()=>[...d.querySelectorAll('article')];
+ assert.equal(cards().length,90);
+ for(const [i,node] of cards().entries()){
+   const s=scans[i];
+   assert.equal(s.position,i);
+   assert.equal(node.querySelector('.name').textContent,files[i].name);
+   assert.equal(node.querySelector('.chip').textContent.replace(' ','').toLowerCase(),s.prediction.toLowerCase());
+   assert.equal(node.querySelector('.confidence').textContent,(100*Math.max(s.matang,s.mentah,s.terlalu)).toFixed(1).replace('.',',')+'%');
+   assert.equal(node.querySelectorAll('.bar').length,3);
+   const preview=await fetch(node.querySelector('img').src);
+   assert.equal(preview.headers.get('content-type'),'image/jpeg');
+   assert.ok((await preview.arrayBuffer()).byteLength>0);
+ }
+ await d.querySelector('.options button').onclick();
+ await $('history').onclick();
+ assert.equal(cards().length,90);
+ assert.match(d.querySelector('.feedback').textContent,/Mentah/);
+ await d.querySelector('.options button:last-child').onclick();
+ assert.equal((await history())[0].scans[0].correction,null);
+ await d.querySelector('.delete').onclick();
+ assert.equal(cards().length,89);
+ console.log('PASS: batch, cards, confidence, previews, history, feedback, undo, delete');
+ dom.window.close();
+})().catch(e=>{console.error(e);process.exitCode=1});

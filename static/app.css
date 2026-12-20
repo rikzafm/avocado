@@ -1,0 +1,30 @@
+nav{margin-left:auto;display:flex;gap:4px;padding:4px;border-radius:24px;background:var(--soft);border:1px solid var(--line)}
+nav button{font-size:14px;border:none;background:transparent;color:var(--mut);padding:7px 16px;border-radius:20px;font-weight:600}
+nav button[aria-pressed=true]{background:var(--brand);color:var(--on-brand)}
+button:disabled{opacity:.5;cursor:default}
+#queue{max-width:720px;margin:24px auto 0;background:var(--card);padding:20px;border-radius:20px}
+#files{max-height:260px;overflow:auto}
+.file{display:flex;align-items:center;gap:12px;border-top:1px solid var(--line);padding:8px 0}
+.file img{width:48px;height:48px;object-fit:cover;border-radius:10px}
+.file span,.name,#current{overflow-wrap:anywhere;min-width:0}
+.file button{margin-left:auto}
+progress{width:min(320px,90%);accent-color:var(--brand)}
+.compact{min-width:auto;height:44px;white-space:nowrap}
+#out h1{margin:0;text-align:left;outline:none}
+#summary,.feedback{color:var(--mut)}
+article,.failure{margin:16px 0;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(14px,3vw,28px)}
+.failure{color:var(--terlalu);overflow-wrap:anywhere}
+.photo img{object-fit:contain}
+.res{grid-template-columns:minmax(0, .9fr) minmax(0,1fr);gap:28px}
+.top{flex-wrap:wrap}
+.chip{font-size:20px}
+.bar{grid-template-columns:110px 1fr 56px;gap:6px;font-size:14px}
+.bar span:last-child{text-align:right}
+.tip,.track{background:var(--soft)}
+.delete{color:var(--terlalu)}
+summary{cursor:pointer;font-weight:600;color:var(--brand)}
+.err:empty{display:none}
+h2{font-size:17px;color:var(--brand);margin:32px 0 0}
+#pager{align-items:center}
+@media(max-width:760px){.res{grid-template-columns:1fr}.photo{max-width:340px;margin:auto}header{font-size:16px;gap:6px;padding:12px}nav button{padding:7px 10px;font-size:13px}.drop{min-height:240px}.row>.btn{min-width:0;padding:0 12px;font-size:14px}.chip{font-size:17px}.top{gap:8px}.busy{padding:40px 0}}
+summary.link{display:inline-block;list-style:none}summary.link::-webkit-details-marker{display:none}.koreksi .btn{padding:0 16px}
