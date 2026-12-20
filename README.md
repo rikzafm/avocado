@@ -21,10 +21,11 @@ See [`training/v4/REPORT.md`](training/v4/REPORT.md) for the full training metho
 
 Prebuilt installers for **Windows (`.exe`)** and **macOS (`.dmg` / `.zip`)** are available on **GitHub Releases**. No Python installation is required — the desktop app runs completely offline using ONNX Runtime (`model/avocado_indonesia_v4.onnx`) and stores scan history in a local SQLite database.
 
-> **macOS first launch:** Releases built without an Apple Developer ID certificate are ad-hoc signed, so macOS Gatekeeper may show *"Alpukat Scan.app is damaged and can't be opened"* when downloaded via a browser. Move **Alpukat Scan.app** to **Applications** and clear the download quarantine attribute once in Terminal:
+> **macOS first launch:** Releases built without an Apple Developer ID certificate are ad-hoc signed, so macOS Gatekeeper may show *"Alpukat Scan.app is damaged and can't be opened"* when downloaded via a browser. Move **Alpukat Scan.app** to **Applications** and run once in Terminal:
 >
 > ```bash
 > xattr -cr "/Applications/Alpukat Scan.app"
+> codesign --force --deep --sign - "/Applications/Alpukat Scan.app"
 > ```
 
 ### Run or build locally
@@ -42,6 +43,16 @@ To build distributable installers locally:
 ```bash
 npm run build:win   # Windows installer (.exe)
 npm run build:mac   # macOS disk image (.dmg)
+```
+
+To build on macOS and upload the `.dmg` and `.zip` to a GitHub Release manually:
+
+```bash
+git pull origin main
+cd electron
+npm install
+CSC_IDENTITY_AUTO_DISCOVERY=false npm run build:mac
+gh release upload v1.0.0 dist/Alpukat-Scan-1.0.0-arm64.dmg dist/Alpukat-Scan-1.0.0-arm64.zip --clobber
 ```
 
 ## Web App (Python / Flask)
