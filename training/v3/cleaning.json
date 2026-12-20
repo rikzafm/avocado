@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "keep": 598,
+    "ambiguous_series": 178,
+    "minority_label": 31,
+    "export_copy": 298,
+    "missing_label": 5,
+    "historical_test": 90
+  },
+  "classes": [
+    208,
+    217,
+    173
+  ],
+  "groups": 46,
+  "families": 69,
+  "pairs_by_retained_count": {
+    "1": 52,
+    "0": 145
+  }
+}

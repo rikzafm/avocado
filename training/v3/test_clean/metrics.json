@@ -1,0 +1,270 @@
+{
+  "original": {
+    "n": 90,
+    "counts": {
+      "Matang": 29,
+      "Mentah": 43,
+      "TerlaluMatang": 18
+    },
+    "groups": 33,
+    "shared_v3_group": 83,
+    "app": {
+      "correct": 77,
+      "accuracy": 0.8555555555555555,
+      "matrix": [
+        [
+          21,
+          8,
+          0
+        ],
+        [
+          4,
+          38,
+          1
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ],
+      "macro_f1": 0.8682277783401379
+    },
+    "v3": {
+      "correct": 76,
+      "accuracy": 0.8444444444444444,
+      "matrix": [
+        [
+          23,
+          6,
+          0
+        ],
+        [
+          8,
+          35,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ],
+      "macro_f1": 0.8666666666666667
+    }
+  },
+  "filtered": {
+    "n": 65,
+    "counts": {
+      "Matang": 19,
+      "Mentah": 28,
+      "TerlaluMatang": 18
+    },
+    "groups": 31,
+    "shared_v3_group": 61,
+    "app": {
+      "correct": 64,
+      "accuracy": 0.9846153846153847,
+      "matrix": [
+        [
+          19,
+          0,
+          0
+        ],
+        [
+          0,
+          27,
+          1
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ],
+      "macro_f1": 0.9849303849303851
+    },
+    "v3": {
+      "correct": 62,
+      "accuracy": 0.9538461538461539,
+      "matrix": [
+        [
+          18,
+          1,
+          0
+        ],
+        [
+          2,
+          26,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ],
+      "macro_f1": 0.9561771561771563
+    }
+  },
+  "representatives": {
+    "n": 42,
+    "counts": {
+      "Matang": 13,
+      "Mentah": 17,
+      "TerlaluMatang": 12
+    },
+    "groups": 31,
+    "shared_v3_group": 40,
+    "app": {
+      "correct": 41,
+      "accuracy": 0.9761904761904762,
+      "matrix": [
+        [
+          13,
+          0,
+          0
+        ],
+        [
+          0,
+          16,
+          1
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ],
+      "macro_f1": 0.9765656565656565
+    },
+    "v3": {
+      "correct": 39,
+      "accuracy": 0.9285714285714286,
+      "matrix": [
+        [
+          12,
+          1,
+          0
+        ],
+        [
+          2,
+          15,
+          0
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ],
+      "macro_f1": 0.9326599326599326
+    }
+  },
+  "no_v3_group_overlap": {
+    "n": 4,
+    "counts": {
+      "Matang": 1,
+      "Mentah": 3
+    },
+    "groups": 2,
+    "shared_v3_group": 0,
+    "app": {
+      "correct": 4,
+      "accuracy": 1.0,
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "macro_f1": null
+    },
+    "v3": {
+      "correct": 3,
+      "accuracy": 0.75,
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "macro_f1": null
+    }
+  },
+  "review": {
+    "n": 25,
+    "counts": {
+      "Mentah": 15,
+      "Matang": 10
+    },
+    "groups": 4,
+    "shared_v3_group": 22,
+    "app": {
+      "correct": 13,
+      "accuracy": 0.52,
+      "matrix": [
+        [
+          2,
+          8,
+          0
+        ],
+        [
+          4,
+          11,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "macro_f1": null
+    },
+    "v3": {
+      "correct": 14,
+      "accuracy": 0.56,
+      "matrix": [
+        [
+          5,
+          5,
+          0
+        ],
+        [
+          6,
+          9,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "macro_f1": null
+    }
+  }
+}

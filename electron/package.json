@@ -1,0 +1,99 @@
+{
+  "name": "alpukat-scan",
+  "productName": "Alpukat Scan",
+  "version": "1.0.0",
+  "main": "main.js",
+  "private": true,
+  "description": "Aplikasi desktop untuk mengecek kematangan alpukat Hass dari foto (EfficientNetV2B2 V4)",
+  "author": "rikzafm",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win",
+    "build:mac": "electron-builder --mac"
+  },
+  "dependencies": {
+    "busboy": "^1.6.0",
+    "onnxruntime-node": "^1.21.0",
+    "sharp": "^0.34.1",
+    "sql.js": "^1.13.0"
+  },
+  "devDependencies": {
+    "electron": "^35.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.rikzafm.alpukatscan",
+    "productName": "Alpukat Scan",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "server.js",
+      "inference.js",
+      "db.js",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "../static",
+        "to": "static"
+      },
+      {
+        "from": "../model/avocado_indonesia_v4.onnx",
+        "to": "model/avocado_indonesia_v4.onnx"
+      },
+      {
+        "from": "../model/labels.txt",
+        "to": "model/labels.txt"
+      },
+      {
+        "from": "../schema.sql",
+        "to": "schema.sql"
+      }
+    ],
+    "asarUnpack": [
+      "node_modules/sharp/**/*",
+      "node_modules/@img/**/*",
+      "node_modules/onnxruntime-node/**/*",
+      "node_modules/sql.js/**/*"
+    ],
+    "win": {
+      "signAndEditExecutable": false,
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "artifactName": "Alpukat-Scan-${version}-Setup.exe"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    },
+    "mac": {
+      "category": "public.app-category.utilities",
+      "icon": "build/icon.png",
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64"
+          ]
+        }
+      ],
+      "artifactName": "Alpukat-Scan-${version}-${arch}.dmg",
+      "identity": null
+    },
+    "dmg": {
+      "title": "Alpukat Scan"
+    }
+  }
+}

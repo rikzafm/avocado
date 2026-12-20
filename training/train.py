@@ -14,7 +14,7 @@ def prob(z):
     p=np.exp(z-z.max(-1,keepdims=True))
     return p/p.sum(-1,keepdims=True)
 
-def fit(trainer,features,idx,mode,steps):
+def fit(trainer,features,idx,mode,steps,reliability=None):
     # Texture, size and color matter. Avoid strong shifts in hue or saturation.
     views=[0,1,2,3,4,5] if mode=='all' else [0,2,3]
     x=features[idx][:,views].reshape(-1,features.shape[-1])
@@ -23,6 +23,9 @@ def fit(trainer,features,idx,mode,steps):
     sigma=np.sqrt(x.var(0)+np.mean(x.var(0))*.25)
     x=np.column_stack([(x-mu)/sigma,np.ones(len(x),'f')])
     weights=np.sqrt(len(target)/(3*np.bincount(target)[target]))
+    if reliability is not None:
+        weights*=np.repeat(reliability[idx],len(views))
+        weights/=weights.mean()
     for step,w in trainer.fit(x,target,weights,steps=steps):
         kernel=w[:-1]/sigma[:,None]
         bias=w[-1]-mu@kernel

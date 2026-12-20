@@ -1,13 +1,49 @@
 # Avocado (Alpukat Scan)
 
-A local web app that classifies Hass avocado ripeness from a photo as **mentah** (unripe), **matang** (ripe) or **terlalu matang** (overripe). It runs a TFLite model on your own machine with a Flask server, and keeps scan history in a local SQLite database.
+A local application that classifies Hass avocado ripeness from a photo as **mentah** (unripe), **matang** (ripe), or **terlalu matang** (overripe). Available as an offline **Electron desktop app** (Windows & macOS, ONNX Runtime) or a local **Python/Flask web app** (TFLite), with scan history stored in a local SQLite database.
 
-## Requirements
+## Model
+
+The deployed classifier is **V4 EfficientNetV2B2 (Track 2 Multi-Roboflow Soup)**, replacing the original V1 `MobileNetV3Large` model:
+
+- **TFLite (Web App):** `model/avocado_indonesia_fp16.tflite` (V1 `MobileNetV3Large` backup kept at `model/avocado_indonesia_fp16_v1_backup.tflite`)
+- **ONNX (Desktop App):** `model/avocado_indonesia_v4.onnx`
+
+### Benchmark highlights (3-view TTA)
+
+- **Official 90-image Roboflow Indonesia test set:** **87.78%** accuracy (79/90, Macro F1 **89.47%**, up from 85.56% in V1)
+- **External holdouts:** **96.97%** (32/33) on *Alpukat 4 Class* and **100.00%** (14/14) on *Avocado Freshness*
+- **`Matang` recall:** **+10.4%** improvement (**82.8%** vs **72.4%** in V1)
+
+See [`training/v4/REPORT.md`](training/v4/REPORT.md) for the full training methodology, cross-validation results, and per-dataset benchmarks.
+
+## Desktop App (Electron)
+
+Prebuilt installers for **Windows (`.exe`)** and **macOS (`.dmg`)** are available on **GitHub Releases**. No Python installation is required — the desktop app runs completely offline using ONNX Runtime (`model/avocado_indonesia_v4.onnx`) and stores scan history in a local SQLite database.
+
+### Run or build locally
+
+Requires Node.js (v22 recommended, matching CI). From the `electron/` directory:
+
+```bash
+cd electron
+npm install
+npm start
+```
+
+To build distributable installers locally:
+
+```bash
+npm run build:win   # Windows installer (.exe)
+npm run build:mac   # macOS disk image (.dmg)
+```
+
+## Web App (Python / Flask)
+
+### Requirements
 
 - Windows with Python 3.12 (x64)
 - A modern browser
-
-## Run it
 
 ### Quick start
 
@@ -31,10 +67,10 @@ If port 8765 is busy, find the process with:
 
 1. Pick photos from the gallery, drag them onto the drop zone, or use the camera button.
 2. Use one centered Hass avocado per photo. JPEG, PNG and WebP are supported, up to 10 MiB and 25 megapixels each.
-3. Select **Scan** and keep the tab open. Each finished photo is saved to history right away.
+3. Select **Scan** and keep the app or tab open. Each finished photo is saved to history right away.
 4. Review the predicted class, all three scores and the advice. You can correct a label or delete a result. History is paged ten batches at a time.
 
-All users of an instance share one history, so keep it on localhost. The model always picks one of three classes, even for unrelated images. Scores are model outputs, not a certification of ripeness or food safety.
+All users of an instance share one history, so keep the web app on localhost. The model always picks one of three classes, even for unrelated images. Scores are model outputs, not a certification of ripeness or food safety.
 
 ## Tests
 
@@ -46,13 +82,15 @@ This runs against an isolated temporary database and compares against the saved 
 
 | Path | Purpose |
 | --- | --- |
+| `electron/` | Offline Electron desktop app (ONNX Runtime + SQLite) |
+| `.github/workflows/release.yml` | GitHub Actions workflow to build Windows/macOS installers and publish releases |
 | `app.py` | Flask app and API |
 | `inference.py` | TFLite model loading and prediction |
 | `database.py`, `schema.sql` | SQLite history storage |
-| `launch.py`, `Start.cmd` | Launchers |
-| `model/` | FP16 TFLite model and labels |
+| `launch.py`, `Start.cmd` | Web app launchers |
+| `model/` | V4 FP16 TFLite model, V1 backup, V4 ONNX export, and labels |
 | `static/` | Front-end assets |
-| `training/` | Training and retraining scripts |
+| `training/` | Training, evaluation, and V4 retraining scripts & reports |
 | `tests/` | Verification scripts |
 | `reference.html` | Original UI mockup |
 

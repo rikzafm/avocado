@@ -38,7 +38,7 @@ def analyze(stream):
         for scale in (1.,.95,.90):
             a,b = round(w*(1-scale)/2),round(h*(1-scale)/2)
             view = img.crop((a,b,w-a,h-b)) if scale != 1 else img
-            # MobileNet already rescales raw RGB internally.
+            # Model rescales raw RGB [0..255] internally.
             x = view.resize((224,224), Image.Resampling.BILINEAR)
             engine.set_tensor(input_id,np.asarray(x,dtype=np.float32)[None])
             engine.invoke()

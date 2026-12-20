@@ -1,8 +1,23 @@
+# Python environments & caches
 .venv/
+.venv_rocm/
 __pycache__/
+
+# Node / Electron
+node_modules/
+electron/dist/
+electron/out/
+
+# Local databases & logs
 *.sqlite3*
 *.log
+
+# Datasets, vendored dependencies, and array caches
 dataset/
 training/deps/
-training/v2/*.npy
+*.npy
+*.npz
+
+# Large Keras checkpoints
 training/v2/*.keras
+training/v4/*.keras

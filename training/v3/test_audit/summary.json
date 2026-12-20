@@ -1,0 +1,120 @@
+{
+  "all": {
+    "n": 90,
+    "labels": {
+      "Matang": 29,
+      "Mentah": 43,
+      "TerlaluMatang": 18
+    },
+    "app": 77,
+    "v3": 76
+  },
+  "groups": 33,
+  "augmented_names": {
+    "n": 69,
+    "labels": {
+      "Matang": 23,
+      "Mentah": 28,
+      "TerlaluMatang": 18
+    },
+    "app": 61,
+    "v3": 61
+  },
+  "angles": {
+    "n": 21,
+    "labels": {
+      "Mentah": 15,
+      "Matang": 6
+    },
+    "app": 16,
+    "v3": 15
+  },
+  "unshared": {
+    "n": 7,
+    "labels": {
+      "Matang": 3,
+      "Mentah": 4
+    },
+    "app": 5,
+    "v3": 3
+  },
+  "mixed_series": [
+    "P16",
+    "P15",
+    "P19"
+  ],
+  "review": {
+    "n": 25,
+    "labels": {
+      "Mentah": 15,
+      "Matang": 10
+    },
+    "app": 13,
+    "v3": 14
+  },
+  "training_matches": {
+    "n": 69,
+    "labels": {
+      "Matang": 22,
+      "Mentah": 29,
+      "TerlaluMatang": 18
+    },
+    "app": 61,
+    "v3": 62
+  },
+  "other_training_label": {
+    "n": 8,
+    "labels": {
+      "Mentah": 6,
+      "Matang": 2
+    },
+    "app": 5,
+    "v3": 5
+  },
+  "test_matches": {
+    "n": 51,
+    "labels": {
+      "Mentah": 23,
+      "Matang": 17,
+      "TerlaluMatang": 11
+    },
+    "app": 43,
+    "v3": 44
+  },
+  "other_test_label": {
+    "n": 17,
+    "labels": {
+      "Mentah": 12,
+      "Matang": 5
+    },
+    "app": 9,
+    "v3": 11
+  },
+  "mixed_angle_labels": {
+    "n": 8,
+    "labels": {
+      "Mentah": 3,
+      "Matang": 5
+    },
+    "app": 4,
+    "v3": 3
+  },
+  "shared_group": {
+    "n": 83,
+    "labels": {
+      "Matang": 26,
+      "Mentah": 39,
+      "TerlaluMatang": 18
+    },
+    "app": 72,
+    "v3": 73
+  },
+  "training_pairs": [
+    535,
+    76
+  ],
+  "test_pairs": [
+    56,
+    19
+  ]
+}

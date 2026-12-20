@@ -1,0 +1,3754 @@
+{
+  "v4_track1_effnetv2b2": {
+    "name": "v4_track1_effnetv2b2",
+    "indo_test_90_1view": {
+      "n": 90,
+      "correct": 76,
+      "accuracy": 0.8444444444444444,
+      "macro_f1": 0.8666666666666667,
+      "log_loss": 0.33486300706863403,
+      "per_class_recall": {
+        "Matang": 0.7931034482758621,
+        "Mentah": 0.813953488372093,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.7666666666666667,
+        "Mentah": 0.8333333333333334,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          23,
+          6,
+          0
+        ],
+        [
+          8,
+          35,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_90_3view": {
+      "n": 90,
+      "correct": 78,
+      "accuracy": 0.8666666666666667,
+      "macro_f1": 0.8845228548516438,
+      "log_loss": 0.3229271471500397,
+      "per_class_recall": {
+        "Matang": 0.7931034482758621,
+        "Mentah": 0.8604651162790697,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.7931034482758621,
+        "Mentah": 0.8604651162790697,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          23,
+          6,
+          0
+        ],
+        [
+          6,
+          37,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_65clean_1view": {
+      "n": 65,
+      "correct": 64,
+      "accuracy": 0.9846153846153847,
+      "macro_f1": 0.9853923853923853,
+      "log_loss": 0.09246567636728287,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 0.9642857142857143,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9743589743589743,
+        "Mentah": 0.9818181818181818,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          19,
+          0,
+          0
+        ],
+        [
+          1,
+          27,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_65clean_3view": {
+      "n": 65,
+      "correct": 65,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "log_loss": 0.09065809845924377,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 1.0,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 1.0,
+        "Mentah": 1.0,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          19,
+          0,
+          0
+        ],
+        [
+          0,
+          28,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_42dedup_1view": {
+      "n": 42,
+      "correct": 41,
+      "accuracy": 0.9761904761904762,
+      "macro_f1": 0.9775533108866442,
+      "log_loss": 0.09704797714948654,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 0.9411764705882353,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9629629629629629,
+        "Mentah": 0.9696969696969697,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          13,
+          0,
+          0
+        ],
+        [
+          1,
+          16,
+          0
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ]
+    },
+    "indo_test_42dedup_3view": {
+      "n": 42,
+      "correct": 42,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "log_loss": 0.0934581607580185,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 1.0,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 1.0,
+        "Mentah": 1.0,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          13,
+          0,
+          0
+        ],
+        [
+          0,
+          17,
+          0
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ]
+    },
+    "gery17_all_1view": {
+      "n": 80,
+      "correct": 2,
+      "accuracy": 0.025,
+      "macro_f1": 0.024390243902439025,
+      "log_loss": 2.6882591247558594,
+      "per_class_recall": {
+        "Matang": 0.05,
+        "Mentah": 0.0
+      },
+      "per_class_f1": {
+        "Matang": 0.04878048780487805,
+        "Mentah": 0.0
+      },
+      "matrix": [
+        [
+          2,
+          0,
+          38
+        ],
+        [
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "gery17_all_3view": {
+      "n": 80,
+      "correct": 3,
+      "accuracy": 0.0375,
+      "macro_f1": 0.03614457831325301,
+      "log_loss": 2.680297374725342,
+      "per_class_recall": {
+        "Matang": 0.075,
+        "Mentah": 0.0
+      },
+      "per_class_f1": {
+        "Matang": 0.07228915662650602,
+        "Mentah": 0.0
+      },
+      "matrix": [
+        [
+          3,
+          0,
+          37
+        ],
+        [
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "mega_all_1view": {
+      "n": 108,
+      "correct": 27,
+      "accuracy": 0.25,
+      "macro_f1": 0.22804054054054054,
+      "log_loss": 1.5862294435501099,
+      "per_class_recall": {
+        "Matang": 0.5581395348837209,
+        "Mentah": 0.046153846153846156
+      },
+      "per_class_f1": {
+        "Matang": 0.375,
+        "Mentah": 0.08108108108108109
+      },
+      "matrix": [
+        [
+          24,
+          6,
+          13
+        ],
+        [
+          61,
+          3,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "mega_all_3view": {
+      "n": 108,
+      "correct": 26,
+      "accuracy": 0.24074074074074073,
+      "macro_f1": 0.21344377190187958,
+      "log_loss": 1.6417486667633057,
+      "per_class_recall": {
+        "Matang": 0.5581395348837209,
+        "Mentah": 0.03076923076923077
+      },
+      "per_class_f1": {
+        "Matang": 0.37209302325581395,
+        "Mentah": 0.0547945205479452
+      },
+      "matrix": [
+        [
+          24,
+          6,
+          13
+        ],
+        [
+          62,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "mega_holdout_1view": {
+      "n": 33,
+      "correct": 5,
+      "accuracy": 0.15151515151515152,
+      "macro_f1": 0.13157894736842105,
+      "log_loss": 1.7186402082443237,
+      "per_class_recall": {
+        "Matang": 0.35714285714285715,
+        "Mentah": 0.0
+      },
+      "per_class_f1": {
+        "Matang": 0.2631578947368421,
+        "Mentah": 0.0
+      },
+      "matrix": [
+        [
+          5,
+          3,
+          6
+        ],
+        [
+          19,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "mega_holdout_3view": {
+      "n": 33,
+      "correct": 5,
+      "accuracy": 0.15151515151515152,
+      "macro_f1": 0.13157894736842105,
+      "log_loss": 1.8097920417785645,
+      "per_class_recall": {
+        "Matang": 0.35714285714285715,
+        "Mentah": 0.0
+      },
+      "per_class_f1": {
+        "Matang": 0.2631578947368421,
+        "Mentah": 0.0
+      },
+      "matrix": [
+        [
+          5,
+          3,
+          6
+        ],
+        [
+          19,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "truports_all_1view": {
+      "n": 145,
+      "correct": 57,
+      "accuracy": 0.3931034482758621,
+      "macro_f1": 0.34997982387429083,
+      "log_loss": 1.196581244468689,
+      "per_class_recall": {
+        "Matang": 0.59375,
+        "Mentah": 0.3333333333333333,
+        "TerlaluMatang": 0.4
+      },
+      "per_class_f1": {
+        "Matang": 0.3064516129032258,
+        "Mentah": 0.4768211920529801,
+        "TerlaluMatang": 0.26666666666666666
+      },
+      "matrix": [
+        [
+          19,
+          5,
+          8
+        ],
+        [
+          72,
+          36,
+          0
+        ],
+        [
+          1,
+          2,
+          2
+        ]
+      ]
+    },
+    "truports_all_3view": {
+      "n": 145,
+      "correct": 59,
+      "accuracy": 0.4068965517241379,
+      "macro_f1": 0.3538251366120219,
+      "log_loss": 1.169683575630188,
+      "per_class_recall": {
+        "Matang": 0.59375,
+        "Mentah": 0.35185185185185186,
+        "TerlaluMatang": 0.4
+      },
+      "per_class_f1": {
+        "Matang": 0.3114754098360656,
+        "Mentah": 0.5,
+        "TerlaluMatang": 0.25
+      },
+      "matrix": [
+        [
+          19,
+          4,
+          9
+        ],
+        [
+          70,
+          38,
+          0
+        ],
+        [
+          1,
+          2,
+          2
+        ]
+      ]
+    },
+    "truports_holdout_1view": {
+      "n": 14,
+      "correct": 7,
+      "accuracy": 0.5,
+      "macro_f1": 0.5384615384615385,
+      "log_loss": 1.2982102632522583,
+      "per_class_recall": {
+        "Matang": 0.5,
+        "Mentah": 0.5
+      },
+      "per_class_f1": {
+        "Matang": 0.46153846153846156,
+        "Mentah": 0.6153846153846154
+      },
+      "matrix": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "truports_holdout_3view": {
+      "n": 14,
+      "correct": 7,
+      "accuracy": 0.5,
+      "macro_f1": 0.5384615384615385,
+      "log_loss": 1.2829729318618774,
+      "per_class_recall": {
+        "Matang": 0.5,
+        "Mentah": 0.5
+      },
+      "per_class_f1": {
+        "Matang": 0.46153846153846156,
+        "Mentah": 0.6153846153846154
+      },
+      "matrix": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "tflite_path": "training\\v4\\v4_track1_effnetv2b2_fp16.tflite",
+    "size_mb": 18.3878,
+    "latency_ms_1view": 11.83729999956995,
+    "max_diff_keras_vs_tflite": 0.00017756223678588867
+  },
+  "v4_track1_effnetv2b2_soup": {
+    "name": "v4_track1_effnetv2b2_soup",
+    "indo_test_90_1view": {
+      "n": 90,
+      "correct": 75,
+      "accuracy": 0.8333333333333334,
+      "macro_f1": 0.8589065255731922,
+      "log_loss": 0.33798152208328247,
+      "per_class_recall": {
+        "Matang": 0.8275862068965517,
+        "Mentah": 0.7674418604651163,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.7619047619047619,
+        "Mentah": 0.8148148148148148,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          24,
+          5,
+          0
+        ],
+        [
+          10,
+          33,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_90_3view": {
+      "n": 90,
+      "correct": 78,
+      "accuracy": 0.8666666666666667,
+      "macro_f1": 0.8857142857142857,
+      "log_loss": 0.33754512667655945,
+      "per_class_recall": {
+        "Matang": 0.8275862068965517,
+        "Mentah": 0.8372093023255814,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.8,
+        "Mentah": 0.8571428571428571,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          24,
+          5,
+          0
+        ],
+        [
+          7,
+          36,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_65clean_1view": {
+      "n": 65,
+      "correct": 64,
+      "accuracy": 0.9846153846153847,
+      "macro_f1": 0.9853923853923853,
+      "log_loss": 0.10260490328073502,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 0.9642857142857143,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9743589743589743,
+        "Mentah": 0.9818181818181818,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          19,
+          0,
+          0
+        ],
+        [
+          1,
+          27,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_65clean_3view": {
+      "n": 65,
+      "correct": 64,
+      "accuracy": 0.9846153846153847,
+      "macro_f1": 0.9853923853923853,
+      "log_loss": 0.10043733566999435,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 0.9642857142857143,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9743589743589743,
+        "Mentah": 0.9818181818181818,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          19,
+          0,
+          0
+        ],
+        [
+          1,
+          27,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_42dedup_1view": {
+      "n": 42,
+      "correct": 41,
+      "accuracy": 0.9761904761904762,
+      "macro_f1": 0.9775533108866442,
+      "log_loss": 0.10610101372003555,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 0.9411764705882353,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9629629629629629,
+        "Mentah": 0.9696969696969697,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          13,
+          0,
+          0
+        ],
+        [
+          1,
+          16,
+          0
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ]
+    },
+    "indo_test_42dedup_3view": {
+      "n": 42,
+      "correct": 41,
+      "accuracy": 0.9761904761904762,
+      "macro_f1": 0.9775533108866442,
+      "log_loss": 0.1060827448964119,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 0.9411764705882353,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9629629629629629,
+        "Mentah": 0.9696969696969697,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          13,
+          0,
+          0
+        ],
+        [
+          1,
+          16,
+          0
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ]
+    },
+    "gery17_all_1view": {
+      "n": 80,
+      "correct": 6,
+      "accuracy": 0.075,
+      "macro_f1": 0.06976744186046512,
+      "log_loss": 2.416325807571411,
+      "per_class_recall": {
+        "Matang": 0.15,
+        "Mentah": 0.0
+      },
+      "per_class_f1": {
+        "Matang": 0.13953488372093023,
+        "Mentah": 0.0
+      },
+      "matrix": [
+        [
+          6,
+          1,
+          33
+        ],
+        [
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "gery17_all_3view": {
+      "n": 80,
+      "correct": 7,
+      "accuracy": 0.0875,
+      "macro_f1": 0.08045977011494253,
+      "log_loss": 2.405038356781006,
+      "per_class_recall": {
+        "Matang": 0.175,
+        "Mentah": 0.0
+      },
+      "per_class_f1": {
+        "Matang": 0.16091954022988506,
+        "Mentah": 0.0
+      },
+      "matrix": [
+        [
+          7,
+          0,
+          33
+        ],
+        [
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "mega_all_1view": {
+      "n": 108,
+      "correct": 44,
+      "accuracy": 0.4074074074074074,
+      "macro_f1": 0.4446808510638298,
+      "log_loss": 1.1500011682510376,
+      "per_class_recall": {
+        "Matang": 0.4883720930232558,
+        "Mentah": 0.35384615384615387
+      },
+      "per_class_f1": {
+        "Matang": 0.4,
+        "Mentah": 0.48936170212765956
+      },
+      "matrix": [
+        [
+          21,
+          6,
+          16
+        ],
+        [
+          41,
+          23,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "mega_all_3view": {
+      "n": 108,
+      "correct": 41,
+      "accuracy": 0.37962962962962965,
+      "macro_f1": 0.41694011484823623,
+      "log_loss": 1.194797396659851,
+      "per_class_recall": {
+        "Matang": 0.46511627906976744,
+        "Mentah": 0.3230769230769231
+      },
+      "per_class_f1": {
+        "Matang": 0.37735849056603776,
+        "Mentah": 0.45652173913043476
+      },
+      "matrix": [
+        [
+          20,
+          6,
+          17
+        ],
+        [
+          43,
+          21,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "mega_holdout_1view": {
+      "n": 33,
+      "correct": 10,
+      "accuracy": 0.30303030303030304,
+      "macro_f1": 0.3367003367003367,
+      "log_loss": 1.2079977989196777,
+      "per_class_recall": {
+        "Matang": 0.35714285714285715,
+        "Mentah": 0.2631578947368421
+      },
+      "per_class_f1": {
+        "Matang": 0.30303030303030304,
+        "Mentah": 0.37037037037037035
+      },
+      "matrix": [
+        [
+          5,
+          3,
+          6
+        ],
+        [
+          14,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "mega_holdout_3view": {
+      "n": 33,
+      "correct": 9,
+      "accuracy": 0.2727272727272727,
+      "macro_f1": 0.30090497737556565,
+      "log_loss": 1.2585711479187012,
+      "per_class_recall": {
+        "Matang": 0.35714285714285715,
+        "Mentah": 0.21052631578947367
+      },
+      "per_class_f1": {
+        "Matang": 0.29411764705882354,
+        "Mentah": 0.3076923076923077
+      },
+      "matrix": [
+        [
+          5,
+          3,
+          6
+        ],
+        [
+          15,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "truports_all_1view": {
+      "n": 145,
+      "correct": 47,
+      "accuracy": 0.32413793103448274,
+      "macro_f1": 0.29356650768415476,
+      "log_loss": 1.1560226678848267,
+      "per_class_recall": {
+        "Matang": 0.46875,
+        "Mentah": 0.2777777777777778,
+        "TerlaluMatang": 0.4
+      },
+      "per_class_f1": {
+        "Matang": 0.24,
+        "Mentah": 0.40540540540540543,
+        "TerlaluMatang": 0.23529411764705882
+      },
+      "matrix": [
+        [
+          15,
+          8,
+          9
+        ],
+        [
+          77,
+          30,
+          1
+        ],
+        [
+          1,
+          2,
+          2
+        ]
+      ]
+    },
+    "truports_all_3view": {
+      "n": 145,
+      "correct": 46,
+      "accuracy": 0.31724137931034485,
+      "macro_f1": 0.2907483406799412,
+      "log_loss": 1.1426681280136108,
+      "per_class_recall": {
+        "Matang": 0.5,
+        "Mentah": 0.25925925925925924,
+        "TerlaluMatang": 0.4
+      },
+      "per_class_f1": {
+        "Matang": 0.24806201550387597,
+        "Mentah": 0.3888888888888889,
+        "TerlaluMatang": 0.23529411764705882
+      },
+      "matrix": [
+        [
+          16,
+          6,
+          10
+        ],
+        [
+          80,
+          28,
+          0
+        ],
+        [
+          1,
+          2,
+          2
+        ]
+      ]
+    },
+    "truports_holdout_1view": {
+      "n": 14,
+      "correct": 6,
+      "accuracy": 0.42857142857142855,
+      "macro_f1": 0.4642857142857143,
+      "log_loss": 1.2176865339279175,
+      "per_class_recall": {
+        "Matang": 0.5,
+        "Mentah": 0.375
+      },
+      "per_class_f1": {
+        "Matang": 0.42857142857142855,
+        "Mentah": 0.5
+      },
+      "matrix": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          5,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "truports_holdout_3view": {
+      "n": 14,
+      "correct": 6,
+      "accuracy": 0.42857142857142855,
+      "macro_f1": 0.4642857142857143,
+      "log_loss": 1.221906304359436,
+      "per_class_recall": {
+        "Matang": 0.5,
+        "Mentah": 0.375
+      },
+      "per_class_f1": {
+        "Matang": 0.42857142857142855,
+        "Mentah": 0.5
+      },
+      "matrix": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          5,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "tflite_path": "training\\v4\\v4_track1_effnetv2b2_soup_fp16.tflite",
+    "size_mb": 18.3878,
+    "latency_ms_1view": 11.790349999500904,
+    "max_diff_keras_vs_tflite": 0.00014420971274375916
+  },
+  "v4_track2_multiroboflow_effnetv2b2": {
+    "name": "v4_track2_multiroboflow_effnetv2b2",
+    "indo_test_90_1view": {
+      "n": 90,
+      "correct": 72,
+      "accuracy": 0.8,
+      "macro_f1": 0.8321678321678322,
+      "log_loss": 0.34877607226371765,
+      "per_class_recall": {
+        "Matang": 0.8275862068965517,
+        "Mentah": 0.6976744186046512,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.7272727272727273,
+        "Mentah": 0.7692307692307693,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          24,
+          5,
+          0
+        ],
+        [
+          13,
+          30,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_90_3view": {
+      "n": 90,
+      "correct": 74,
+      "accuracy": 0.8222222222222222,
+      "macro_f1": 0.8489378442171519,
+      "log_loss": 0.34371474385261536,
+      "per_class_recall": {
+        "Matang": 0.7931034482758621,
+        "Mentah": 0.7674418604651163,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.7419354838709677,
+        "Mentah": 0.8048780487804879,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          23,
+          6,
+          0
+        ],
+        [
+          10,
+          33,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_65clean_1view": {
+      "n": 65,
+      "correct": 63,
+      "accuracy": 0.9692307692307692,
+      "macro_f1": 0.9709876543209877,
+      "log_loss": 0.10663921386003494,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 0.9285714285714286,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.95,
+        "Mentah": 0.9629629629629629,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          19,
+          0,
+          0
+        ],
+        [
+          2,
+          26,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_65clean_3view": {
+      "n": 65,
+      "correct": 64,
+      "accuracy": 0.9846153846153847,
+      "macro_f1": 0.9853923853923853,
+      "log_loss": 0.10584302991628647,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 0.9642857142857143,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9743589743589743,
+        "Mentah": 0.9818181818181818,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          19,
+          0,
+          0
+        ],
+        [
+          1,
+          27,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_42dedup_1view": {
+      "n": 42,
+      "correct": 40,
+      "accuracy": 0.9523809523809523,
+      "macro_f1": 0.9553571428571429,
+      "log_loss": 0.11643137037754059,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 0.8823529411764706,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9285714285714286,
+        "Mentah": 0.9375,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          13,
+          0,
+          0
+        ],
+        [
+          2,
+          15,
+          0
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ]
+    },
+    "indo_test_42dedup_3view": {
+      "n": 42,
+      "correct": 41,
+      "accuracy": 0.9761904761904762,
+      "macro_f1": 0.9775533108866442,
+      "log_loss": 0.1152687519788742,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 0.9411764705882353,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9629629629629629,
+        "Mentah": 0.9696969696969697,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          13,
+          0,
+          0
+        ],
+        [
+          1,
+          16,
+          0
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ]
+    },
+    "gery17_all_1view": {
+      "n": 80,
+      "correct": 54,
+      "accuracy": 0.675,
+      "macro_f1": 0.7237042682926829,
+      "log_loss": 0.7365516424179077,
+      "per_class_recall": {
+        "Matang": 0.475,
+        "Mentah": 0.875
+      },
+      "per_class_f1": {
+        "Matang": 0.59375,
+        "Mentah": 0.8536585365853658
+      },
+      "matrix": [
+        [
+          19,
+          7,
+          14
+        ],
+        [
+          5,
+          35,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "gery17_all_3view": {
+      "n": 80,
+      "correct": 47,
+      "accuracy": 0.5875,
+      "macro_f1": 0.6431585292344786,
+      "log_loss": 0.8117634654045105,
+      "per_class_recall": {
+        "Matang": 0.375,
+        "Mentah": 0.8
+      },
+      "per_class_f1": {
+        "Matang": 0.47619047619047616,
+        "Mentah": 0.810126582278481
+      },
+      "matrix": [
+        [
+          15,
+          7,
+          18
+        ],
+        [
+          8,
+          32,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "mega_holdout_1view": {
+      "n": 33,
+      "correct": 32,
+      "accuracy": 0.9696969696969697,
+      "macro_f1": 0.9686609686609686,
+      "log_loss": 0.17794384062290192,
+      "per_class_recall": {
+        "Matang": 0.9285714285714286,
+        "Mentah": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9629629629629629,
+        "Mentah": 0.9743589743589743
+      },
+      "matrix": [
+        [
+          13,
+          1,
+          0
+        ],
+        [
+          0,
+          19,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "mega_holdout_3view": {
+      "n": 33,
+      "correct": 32,
+      "accuracy": 0.9696969696969697,
+      "macro_f1": 0.9686609686609686,
+      "log_loss": 0.17871356010437012,
+      "per_class_recall": {
+        "Matang": 0.9285714285714286,
+        "Mentah": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9629629629629629,
+        "Mentah": 0.9743589743589743
+      },
+      "matrix": [
+        [
+          13,
+          1,
+          0
+        ],
+        [
+          0,
+          19,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "truports_holdout_1view": {
+      "n": 14,
+      "correct": 14,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "log_loss": 0.08367300778627396,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 1.0,
+        "Mentah": 1.0
+      },
+      "matrix": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "truports_holdout_3view": {
+      "n": 14,
+      "correct": 14,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "log_loss": 0.08437681198120117,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 1.0,
+        "Mentah": 1.0
+      },
+      "matrix": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "tflite_path": "training\\v4\\v4_track2_multiroboflow_effnetv2b2_fp16.tflite",
+    "size_mb": 18.3878,
+    "latency_ms_1view": 11.866537500281993,
+    "max_diff_keras_vs_tflite": 0.00012534856796264648
+  },
+  "v4_track2_multiroboflow_effnetv2b2_soup": {
+    "name": "v4_track2_multiroboflow_effnetv2b2_soup",
+    "indo_test_90_1view": {
+      "n": 90,
+      "correct": 76,
+      "accuracy": 0.8444444444444444,
+      "macro_f1": 0.8678206136900078,
+      "log_loss": 0.3512957990169525,
+      "per_class_recall": {
+        "Matang": 0.8275862068965517,
+        "Mentah": 0.7906976744186046,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.7741935483870968,
+        "Mentah": 0.8292682926829268,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          24,
+          5,
+          0
+        ],
+        [
+          9,
+          34,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_90_3view": {
+      "n": 90,
+      "correct": 79,
+      "accuracy": 0.8777777777777778,
+      "macro_f1": 0.894715852442672,
+      "log_loss": 0.3426697254180908,
+      "per_class_recall": {
+        "Matang": 0.8275862068965517,
+        "Mentah": 0.8604651162790697,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.8135593220338984,
+        "Mentah": 0.8705882352941177,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          24,
+          5,
+          0
+        ],
+        [
+          6,
+          37,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_65clean_1view": {
+      "n": 65,
+      "correct": 63,
+      "accuracy": 0.9692307692307692,
+      "macro_f1": 0.9709876543209877,
+      "log_loss": 0.12779997289180756,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 0.9285714285714286,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.95,
+        "Mentah": 0.9629629629629629,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          19,
+          0,
+          0
+        ],
+        [
+          2,
+          26,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_65clean_3view": {
+      "n": 65,
+      "correct": 64,
+      "accuracy": 0.9846153846153847,
+      "macro_f1": 0.9853923853923853,
+      "log_loss": 0.11512834578752518,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 0.9642857142857143,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9743589743589743,
+        "Mentah": 0.9818181818181818,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          19,
+          0,
+          0
+        ],
+        [
+          1,
+          27,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_42dedup_1view": {
+      "n": 42,
+      "correct": 40,
+      "accuracy": 0.9523809523809523,
+      "macro_f1": 0.9553571428571429,
+      "log_loss": 0.13009493052959442,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 0.8823529411764706,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9285714285714286,
+        "Mentah": 0.9375,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          13,
+          0,
+          0
+        ],
+        [
+          2,
+          15,
+          0
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ]
+    },
+    "indo_test_42dedup_3view": {
+      "n": 42,
+      "correct": 41,
+      "accuracy": 0.9761904761904762,
+      "macro_f1": 0.9775533108866442,
+      "log_loss": 0.11790140718221664,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 0.9411764705882353,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9629629629629629,
+        "Mentah": 0.9696969696969697,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          13,
+          0,
+          0
+        ],
+        [
+          1,
+          16,
+          0
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ]
+    },
+    "gery17_all_1view": {
+      "n": 80,
+      "correct": 53,
+      "accuracy": 0.6625,
+      "macro_f1": 0.7110074626865671,
+      "log_loss": 0.7091338038444519,
+      "per_class_recall": {
+        "Matang": 0.5,
+        "Mentah": 0.825
+      },
+      "per_class_f1": {
+        "Matang": 0.5970149253731343,
+        "Mentah": 0.825
+      },
+      "matrix": [
+        [
+          20,
+          7,
+          13
+        ],
+        [
+          7,
+          33,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "gery17_all_3view": {
+      "n": 80,
+      "correct": 51,
+      "accuracy": 0.6375,
+      "macro_f1": 0.6924524750611707,
+      "log_loss": 0.7412038445472717,
+      "per_class_recall": {
+        "Matang": 0.5,
+        "Mentah": 0.775
+      },
+      "per_class_f1": {
+        "Matang": 0.5797101449275363,
+        "Mentah": 0.8051948051948052
+      },
+      "matrix": [
+        [
+          20,
+          6,
+          14
+        ],
+        [
+          9,
+          31,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "mega_holdout_1view": {
+      "n": 33,
+      "correct": 32,
+      "accuracy": 0.9696969696969697,
+      "macro_f1": 0.9686609686609686,
+      "log_loss": 0.19375106692314148,
+      "per_class_recall": {
+        "Matang": 0.9285714285714286,
+        "Mentah": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9629629629629629,
+        "Mentah": 0.9743589743589743
+      },
+      "matrix": [
+        [
+          13,
+          1,
+          0
+        ],
+        [
+          0,
+          19,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "mega_holdout_3view": {
+      "n": 33,
+      "correct": 32,
+      "accuracy": 0.9696969696969697,
+      "macro_f1": 0.9686609686609686,
+      "log_loss": 0.18684884905815125,
+      "per_class_recall": {
+        "Matang": 0.9285714285714286,
+        "Mentah": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9629629629629629,
+        "Mentah": 0.9743589743589743
+      },
+      "matrix": [
+        [
+          13,
+          1,
+          0
+        ],
+        [
+          0,
+          19,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "truports_holdout_1view": {
+      "n": 14,
+      "correct": 14,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "log_loss": 0.09219320863485336,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 1.0,
+        "Mentah": 1.0
+      },
+      "matrix": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "truports_holdout_3view": {
+      "n": 14,
+      "correct": 14,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "log_loss": 0.10029739141464233,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 1.0,
+        "Mentah": 1.0
+      },
+      "matrix": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "tflite_path": "training\\v4\\v4_track2_multiroboflow_effnetv2b2_soup_fp16.tflite",
+    "size_mb": 18.3878,
+    "latency_ms_1view": 11.933624999983294,
+    "max_diff_keras_vs_tflite": 0.00016880035400390625
+  },
+  "v4_track1_effnetv2b0": {
+    "name": "v4_track1_effnetv2b0",
+    "indo_test_90_1view": {
+      "n": 90,
+      "correct": 74,
+      "accuracy": 0.8222222222222222,
+      "macro_f1": 0.8476190476190476,
+      "log_loss": 0.34538018703460693,
+      "per_class_recall": {
+        "Matang": 0.7586206896551724,
+        "Mentah": 0.7906976744186046,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.7333333333333333,
+        "Mentah": 0.8095238095238095,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          22,
+          7,
+          0
+        ],
+        [
+          9,
+          34,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_90_3view": {
+      "n": 90,
+      "correct": 78,
+      "accuracy": 0.8666666666666667,
+      "macro_f1": 0.8857142857142857,
+      "log_loss": 0.33101463317871094,
+      "per_class_recall": {
+        "Matang": 0.8275862068965517,
+        "Mentah": 0.8372093023255814,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.8,
+        "Mentah": 0.8571428571428571,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          24,
+          5,
+          0
+        ],
+        [
+          7,
+          36,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_65clean_1view": {
+      "n": 65,
+      "correct": 63,
+      "accuracy": 0.9692307692307692,
+      "macro_f1": 0.9699872286079182,
+      "log_loss": 0.0985940471291542,
+      "per_class_recall": {
+        "Matang": 0.8947368421052632,
+        "Mentah": 1.0,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9444444444444444,
+        "Mentah": 0.9655172413793104,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          17,
+          2,
+          0
+        ],
+        [
+          0,
+          28,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_65clean_3view": {
+      "n": 65,
+      "correct": 65,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "log_loss": 0.0994526818394661,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 1.0,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 1.0,
+        "Mentah": 1.0,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          19,
+          0,
+          0
+        ],
+        [
+          0,
+          28,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_42dedup_1view": {
+      "n": 42,
+      "correct": 41,
+      "accuracy": 0.9761904761904762,
+      "macro_f1": 0.9771428571428572,
+      "log_loss": 0.10413552820682526,
+      "per_class_recall": {
+        "Matang": 0.9230769230769231,
+        "Mentah": 1.0,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.96,
+        "Mentah": 0.9714285714285714,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          12,
+          1,
+          0
+        ],
+        [
+          0,
+          17,
+          0
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ]
+    },
+    "indo_test_42dedup_3view": {
+      "n": 42,
+      "correct": 42,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "log_loss": 0.10518293082714081,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 1.0,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 1.0,
+        "Mentah": 1.0,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          13,
+          0,
+          0
+        ],
+        [
+          0,
+          17,
+          0
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ]
+    },
+    "gery17_all_1view": {
+      "n": 80,
+      "correct": 21,
+      "accuracy": 0.2625,
+      "macro_f1": 0.2079207920792079,
+      "log_loss": 2.188915729522705,
+      "per_class_recall": {
+        "Matang": 0.525,
+        "Mentah": 0.0
+      },
+      "per_class_f1": {
+        "Matang": 0.4158415841584158,
+        "Mentah": 0.0
+      },
+      "matrix": [
+        [
+          21,
+          0,
+          19
+        ],
+        [
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "gery17_all_3view": {
+      "n": 80,
+      "correct": 21,
+      "accuracy": 0.2625,
+      "macro_f1": 0.2079207920792079,
+      "log_loss": 2.201646327972412,
+      "per_class_recall": {
+        "Matang": 0.525,
+        "Mentah": 0.0
+      },
+      "per_class_f1": {
+        "Matang": 0.4158415841584158,
+        "Mentah": 0.0
+      },
+      "matrix": [
+        [
+          21,
+          0,
+          19
+        ],
+        [
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "mega_all_1view": {
+      "n": 108,
+      "correct": 43,
+      "accuracy": 0.39814814814814814,
+      "macro_f1": 0.4591836734693877,
+      "log_loss": 1.3513827323913574,
+      "per_class_recall": {
+        "Matang": 0.3953488372093023,
+        "Mentah": 0.4
+      },
+      "per_class_f1": {
+        "Matang": 0.3469387755102041,
+        "Mentah": 0.5714285714285714
+      },
+      "matrix": [
+        [
+          17,
+          0,
+          26
+        ],
+        [
+          38,
+          26,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "mega_all_3view": {
+      "n": 108,
+      "correct": 40,
+      "accuracy": 0.37037037037037035,
+      "macro_f1": 0.4296804680468047,
+      "log_loss": 1.362642765045166,
+      "per_class_recall": {
+        "Matang": 0.3953488372093023,
+        "Mentah": 0.35384615384615387
+      },
+      "per_class_f1": {
+        "Matang": 0.33663366336633666,
+        "Mentah": 0.5227272727272727
+      },
+      "matrix": [
+        [
+          17,
+          0,
+          26
+        ],
+        [
+          41,
+          23,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "mega_holdout_1view": {
+      "n": 33,
+      "correct": 12,
+      "accuracy": 0.36363636363636365,
+      "macro_f1": 0.4342273307790549,
+      "log_loss": 1.517511010169983,
+      "per_class_recall": {
+        "Matang": 0.2857142857142857,
+        "Mentah": 0.42105263157894735
+      },
+      "per_class_f1": {
+        "Matang": 0.27586206896551724,
+        "Mentah": 0.5925925925925926
+      },
+      "matrix": [
+        [
+          4,
+          0,
+          10
+        ],
+        [
+          11,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "mega_holdout_3view": {
+      "n": 33,
+      "correct": 12,
+      "accuracy": 0.36363636363636365,
+      "macro_f1": 0.4342273307790549,
+      "log_loss": 1.5456478595733643,
+      "per_class_recall": {
+        "Matang": 0.2857142857142857,
+        "Mentah": 0.42105263157894735
+      },
+      "per_class_f1": {
+        "Matang": 0.27586206896551724,
+        "Mentah": 0.5925925925925926
+      },
+      "matrix": [
+        [
+          4,
+          0,
+          10
+        ],
+        [
+          11,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "truports_all_1view": {
+      "n": 145,
+      "correct": 46,
+      "accuracy": 0.31724137931034485,
+      "macro_f1": 0.25593552243728485,
+      "log_loss": 1.150627851486206,
+      "per_class_recall": {
+        "Matang": 0.09375,
+        "Mentah": 0.37037037037037035,
+        "TerlaluMatang": 0.6
+      },
+      "per_class_f1": {
+        "Matang": 0.05825242718446602,
+        "Mentah": 0.5095541401273885,
+        "TerlaluMatang": 0.2
+      },
+      "matrix": [
+        [
+          3,
+          9,
+          20
+        ],
+        [
+          66,
+          40,
+          2
+        ],
+        [
+          2,
+          0,
+          3
+        ]
+      ]
+    },
+    "truports_all_3view": {
+      "n": 145,
+      "correct": 50,
+      "accuracy": 0.3448275862068966,
+      "macro_f1": 0.27336280797891105,
+      "log_loss": 1.1110988855361938,
+      "per_class_recall": {
+        "Matang": 0.125,
+        "Mentah": 0.39814814814814814,
+        "TerlaluMatang": 0.6
+      },
+      "per_class_f1": {
+        "Matang": 0.07920792079207921,
+        "Mentah": 0.5408805031446541,
+        "TerlaluMatang": 0.2
+      },
+      "matrix": [
+        [
+          4,
+          7,
+          21
+        ],
+        [
+          64,
+          43,
+          1
+        ],
+        [
+          1,
+          1,
+          3
+        ]
+      ]
+    },
+    "truports_holdout_1view": {
+      "n": 14,
+      "correct": 5,
+      "accuracy": 0.35714285714285715,
+      "macro_f1": 0.3125,
+      "log_loss": 1.1571595668792725,
+      "per_class_recall": {
+        "Matang": 0.0,
+        "Mentah": 0.625
+      },
+      "per_class_f1": {
+        "Matang": 0.0,
+        "Mentah": 0.625
+      },
+      "matrix": [
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          3,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "truports_holdout_3view": {
+      "n": 14,
+      "correct": 5,
+      "accuracy": 0.35714285714285715,
+      "macro_f1": 0.3125,
+      "log_loss": 1.1534767150878906,
+      "per_class_recall": {
+        "Matang": 0.0,
+        "Mentah": 0.625
+      },
+      "per_class_f1": {
+        "Matang": 0.0,
+        "Mentah": 0.625
+      },
+      "matrix": [
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          3,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "tflite_path": "training\\v4\\v4_track1_effnetv2b0_fp16.tflite",
+    "size_mb": 12.627088,
+    "latency_ms_1view": 8.614500000476255,
+    "max_diff_keras_vs_tflite": 0.00010699033737182617
+  },
+  "v4_track1_effnetv2b0_soup": {
+    "name": "v4_track1_effnetv2b0_soup",
+    "indo_test_90_1view": {
+      "n": 90,
+      "correct": 74,
+      "accuracy": 0.8222222222222222,
+      "macro_f1": 0.85,
+      "log_loss": 0.3671116232872009,
+      "per_class_recall": {
+        "Matang": 0.8275862068965517,
+        "Mentah": 0.7441860465116279,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.75,
+        "Mentah": 0.8,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          24,
+          5,
+          0
+        ],
+        [
+          11,
+          32,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_90_3view": {
+      "n": 90,
+      "correct": 71,
+      "accuracy": 0.7888888888888889,
+      "macro_f1": 0.8232215545648381,
+      "log_loss": 0.3489989936351776,
+      "per_class_recall": {
+        "Matang": 0.8275862068965517,
+        "Mentah": 0.6744186046511628,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.7164179104477612,
+        "Mentah": 0.7532467532467533,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          24,
+          5,
+          0
+        ],
+        [
+          14,
+          29,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_65clean_1view": {
+      "n": 65,
+      "correct": 63,
+      "accuracy": 0.9692307692307692,
+      "macro_f1": 0.9709876543209877,
+      "log_loss": 0.12037327140569687,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 0.9285714285714286,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.95,
+        "Mentah": 0.9629629629629629,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          19,
+          0,
+          0
+        ],
+        [
+          2,
+          26,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_65clean_3view": {
+      "n": 65,
+      "correct": 62,
+      "accuracy": 0.9538461538461539,
+      "macro_f1": 0.9567418315692592,
+      "log_loss": 0.12208333611488342,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 0.8928571428571429,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.926829268292683,
+        "Mentah": 0.9433962264150944,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          19,
+          0,
+          0
+        ],
+        [
+          3,
+          25,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_42dedup_1view": {
+      "n": 42,
+      "correct": 40,
+      "accuracy": 0.9523809523809523,
+      "macro_f1": 0.9553571428571429,
+      "log_loss": 0.11949961632490158,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 0.8823529411764706,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9285714285714286,
+        "Mentah": 0.9375,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          13,
+          0,
+          0
+        ],
+        [
+          2,
+          15,
+          0
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ]
+    },
+    "indo_test_42dedup_3view": {
+      "n": 42,
+      "correct": 39,
+      "accuracy": 0.9285714285714286,
+      "macro_f1": 0.9332591768631814,
+      "log_loss": 0.12442053109407425,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 0.8235294117647058,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.896551724137931,
+        "Mentah": 0.9032258064516129,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          13,
+          0,
+          0
+        ],
+        [
+          3,
+          14,
+          0
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ]
+    },
+    "gery17_all_1view": {
+      "n": 80,
+      "correct": 14,
+      "accuracy": 0.175,
+      "macro_f1": 0.14893617021276595,
+      "log_loss": 2.1129188537597656,
+      "per_class_recall": {
+        "Matang": 0.35,
+        "Mentah": 0.0
+      },
+      "per_class_f1": {
+        "Matang": 0.2978723404255319,
+        "Mentah": 0.0
+      },
+      "matrix": [
+        [
+          14,
+          0,
+          26
+        ],
+        [
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "gery17_all_3view": {
+      "n": 80,
+      "correct": 15,
+      "accuracy": 0.1875,
+      "macro_f1": 0.15789473684210525,
+      "log_loss": 2.121601104736328,
+      "per_class_recall": {
+        "Matang": 0.375,
+        "Mentah": 0.0
+      },
+      "per_class_f1": {
+        "Matang": 0.3157894736842105,
+        "Mentah": 0.0
+      },
+      "matrix": [
+        [
+          15,
+          0,
+          25
+        ],
+        [
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "mega_all_1view": {
+      "n": 108,
+      "correct": 44,
+      "accuracy": 0.4074074074074074,
+      "macro_f1": 0.46284408660646287,
+      "log_loss": 1.2070229053497314,
+      "per_class_recall": {
+        "Matang": 0.4418604651162791,
+        "Mentah": 0.38461538461538464
+      },
+      "per_class_f1": {
+        "Matang": 0.37623762376237624,
+        "Mentah": 0.5494505494505495
+      },
+      "matrix": [
+        [
+          19,
+          1,
+          23
+        ],
+        [
+          39,
+          25,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "mega_all_3view": {
+      "n": 108,
+      "correct": 45,
+      "accuracy": 0.4166666666666667,
+      "macro_f1": 0.4726086956521739,
+      "log_loss": 1.2081385850906372,
+      "per_class_recall": {
+        "Matang": 0.4418604651162791,
+        "Mentah": 0.4
+      },
+      "per_class_f1": {
+        "Matang": 0.38,
+        "Mentah": 0.5652173913043478
+      },
+      "matrix": [
+        [
+          19,
+          1,
+          23
+        ],
+        [
+          38,
+          26,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "mega_holdout_1view": {
+      "n": 33,
+      "correct": 13,
+      "accuracy": 0.3939393939393939,
+      "macro_f1": 0.4629629629629629,
+      "log_loss": 1.3151798248291016,
+      "per_class_recall": {
+        "Matang": 0.35714285714285715,
+        "Mentah": 0.42105263157894735
+      },
+      "per_class_f1": {
+        "Matang": 0.3333333333333333,
+        "Mentah": 0.5925925925925926
+      },
+      "matrix": [
+        [
+          5,
+          0,
+          9
+        ],
+        [
+          11,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "mega_holdout_3view": {
+      "n": 33,
+      "correct": 13,
+      "accuracy": 0.3939393939393939,
+      "macro_f1": 0.4629629629629629,
+      "log_loss": 1.3401107788085938,
+      "per_class_recall": {
+        "Matang": 0.35714285714285715,
+        "Mentah": 0.42105263157894735
+      },
+      "per_class_f1": {
+        "Matang": 0.3333333333333333,
+        "Mentah": 0.5925925925925926
+      },
+      "matrix": [
+        [
+          5,
+          0,
+          9
+        ],
+        [
+          11,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "truports_all_1view": {
+      "n": 145,
+      "correct": 21,
+      "accuracy": 0.14482758620689656,
+      "macro_f1": 0.14503312544928212,
+      "log_loss": 1.3426079750061035,
+      "per_class_recall": {
+        "Matang": 0.15625,
+        "Mentah": 0.12962962962962962,
+        "TerlaluMatang": 0.4
+      },
+      "per_class_f1": {
+        "Matang": 0.07518796992481203,
+        "Mentah": 0.21705426356589147,
+        "TerlaluMatang": 0.14285714285714285
+      },
+      "matrix": [
+        [
+          5,
+          6,
+          21
+        ],
+        [
+          94,
+          14,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "truports_all_3view": {
+      "n": 145,
+      "correct": 22,
+      "accuracy": 0.15172413793103448,
+      "macro_f1": 0.150386460554371,
+      "log_loss": 1.330987811088562,
+      "per_class_recall": {
+        "Matang": 0.1875,
+        "Mentah": 0.12962962962962962,
+        "TerlaluMatang": 0.4
+      },
+      "per_class_f1": {
+        "Matang": 0.08955223880597014,
+        "Mentah": 0.21875,
+        "TerlaluMatang": 0.14285714285714285
+      },
+      "matrix": [
+        [
+          6,
+          5,
+          21
+        ],
+        [
+          94,
+          14,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "truports_holdout_1view": {
+      "n": 14,
+      "correct": 1,
+      "accuracy": 0.07142857142857142,
+      "macro_f1": 0.09090909090909091,
+      "log_loss": 1.4068745374679565,
+      "per_class_recall": {
+        "Matang": 0.0,
+        "Mentah": 0.125
+      },
+      "per_class_f1": {
+        "Matang": 0.0,
+        "Mentah": 0.18181818181818182
+      },
+      "matrix": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          7,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "truports_holdout_3view": {
+      "n": 14,
+      "correct": 0,
+      "accuracy": 0.0,
+      "macro_f1": 0.0,
+      "log_loss": 1.4173011779785156,
+      "per_class_recall": {
+        "Matang": 0.0,
+        "Mentah": 0.0
+      },
+      "per_class_f1": {
+        "Matang": 0.0,
+        "Mentah": 0.0
+      },
+      "matrix": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "tflite_path": "training\\v4\\v4_track1_effnetv2b0_soup_fp16.tflite",
+    "size_mb": 12.627088,
+    "latency_ms_1view": 8.554087499760499,
+    "max_diff_keras_vs_tflite": 0.00020319223403930664
+  },
+  "v4_track2_multiroboflow_effnetv2b0": {
+    "name": "v4_track2_multiroboflow_effnetv2b0",
+    "indo_test_90_1view": {
+      "n": 90,
+      "correct": 73,
+      "accuracy": 0.8111111111111111,
+      "macro_f1": 0.8400940623162846,
+      "log_loss": 0.3894534111022949,
+      "per_class_recall": {
+        "Matang": 0.7931034482758621,
+        "Mentah": 0.7441860465116279,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.7301587301587301,
+        "Mentah": 0.7901234567901234,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          23,
+          6,
+          0
+        ],
+        [
+          11,
+          32,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_90_3view": {
+      "n": 90,
+      "correct": 75,
+      "accuracy": 0.8333333333333334,
+      "macro_f1": 0.8597857838364167,
+      "log_loss": 0.3711165487766266,
+      "per_class_recall": {
+        "Matang": 0.8620689655172413,
+        "Mentah": 0.7441860465116279,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.7692307692307693,
+        "Mentah": 0.810126582278481,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          25,
+          4,
+          0
+        ],
+        [
+          11,
+          32,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_65clean_1view": {
+      "n": 65,
+      "correct": 63,
+      "accuracy": 0.9692307692307692,
+      "macro_f1": 0.9705513784461153,
+      "log_loss": 0.10885445028543472,
+      "per_class_recall": {
+        "Matang": 0.9473684210526315,
+        "Mentah": 0.9642857142857143,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9473684210526315,
+        "Mentah": 0.9642857142857143,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          18,
+          1,
+          0
+        ],
+        [
+          1,
+          27,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_65clean_3view": {
+      "n": 65,
+      "correct": 64,
+      "accuracy": 0.9846153846153847,
+      "macro_f1": 0.9853923853923853,
+      "log_loss": 0.11054965853691101,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 0.9642857142857143,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9743589743589743,
+        "Mentah": 0.9818181818181818,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          19,
+          0,
+          0
+        ],
+        [
+          1,
+          27,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_42dedup_1view": {
+      "n": 42,
+      "correct": 41,
+      "accuracy": 0.9761904761904762,
+      "macro_f1": 0.9775533108866442,
+      "log_loss": 0.10991029441356659,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 0.9411764705882353,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9629629629629629,
+        "Mentah": 0.9696969696969697,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          13,
+          0,
+          0
+        ],
+        [
+          1,
+          16,
+          0
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ]
+    },
+    "indo_test_42dedup_3view": {
+      "n": 42,
+      "correct": 41,
+      "accuracy": 0.9761904761904762,
+      "macro_f1": 0.9775533108866442,
+      "log_loss": 0.1157258003950119,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 0.9411764705882353,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9629629629629629,
+        "Mentah": 0.9696969696969697,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          13,
+          0,
+          0
+        ],
+        [
+          1,
+          16,
+          0
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ]
+    },
+    "gery17_all_1view": {
+      "n": 80,
+      "correct": 61,
+      "accuracy": 0.7625,
+      "macro_f1": 0.7723264389931057,
+      "log_loss": 0.6503860354423523,
+      "per_class_recall": {
+        "Matang": 0.775,
+        "Mentah": 0.75
+      },
+      "per_class_f1": {
+        "Matang": 0.7654320987654321,
+        "Mentah": 0.7792207792207793
+      },
+      "matrix": [
+        [
+          31,
+          7,
+          2
+        ],
+        [
+          10,
+          30,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "gery17_all_3view": {
+      "n": 80,
+      "correct": 62,
+      "accuracy": 0.775,
+      "macro_f1": 0.7795238095238095,
+      "log_loss": 0.6601435542106628,
+      "per_class_recall": {
+        "Matang": 0.825,
+        "Mentah": 0.725
+      },
+      "per_class_f1": {
+        "Matang": 0.7857142857142857,
+        "Mentah": 0.7733333333333333
+      },
+      "matrix": [
+        [
+          33,
+          6,
+          1
+        ],
+        [
+          11,
+          29,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "mega_holdout_1view": {
+      "n": 33,
+      "correct": 32,
+      "accuracy": 0.9696969696969697,
+      "macro_f1": 0.9686609686609686,
+      "log_loss": 0.19964221119880676,
+      "per_class_recall": {
+        "Matang": 0.9285714285714286,
+        "Mentah": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9629629629629629,
+        "Mentah": 0.9743589743589743
+      },
+      "matrix": [
+        [
+          13,
+          1,
+          0
+        ],
+        [
+          0,
+          19,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "mega_holdout_3view": {
+      "n": 33,
+      "correct": 32,
+      "accuracy": 0.9696969696969697,
+      "macro_f1": 0.9686609686609686,
+      "log_loss": 0.18605618178844452,
+      "per_class_recall": {
+        "Matang": 0.9285714285714286,
+        "Mentah": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9629629629629629,
+        "Mentah": 0.9743589743589743
+      },
+      "matrix": [
+        [
+          13,
+          1,
+          0
+        ],
+        [
+          0,
+          19,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "truports_holdout_1view": {
+      "n": 14,
+      "correct": 14,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "log_loss": 0.08934811502695084,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 1.0,
+        "Mentah": 1.0
+      },
+      "matrix": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "truports_holdout_3view": {
+      "n": 14,
+      "correct": 14,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "log_loss": 0.08761966228485107,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 1.0,
+        "Mentah": 1.0
+      },
+      "matrix": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "tflite_path": "training\\v4\\v4_track2_multiroboflow_effnetv2b0_fp16.tflite",
+    "size_mb": 12.627088,
+    "latency_ms_1view": 8.869237500221061,
+    "max_diff_keras_vs_tflite": 0.00010901689529418945
+  },
+  "v4_track2_multiroboflow_effnetv2b0_soup": {
+    "name": "v4_track2_multiroboflow_effnetv2b0_soup",
+    "indo_test_90_1view": {
+      "n": 90,
+      "correct": 77,
+      "accuracy": 0.8555555555555555,
+      "macro_f1": 0.8767529132925143,
+      "log_loss": 0.3548072874546051,
+      "per_class_recall": {
+        "Matang": 0.8275862068965517,
+        "Mentah": 0.813953488372093,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.7868852459016393,
+        "Mentah": 0.8433734939759037,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          24,
+          5,
+          0
+        ],
+        [
+          8,
+          35,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_90_3view": {
+      "n": 90,
+      "correct": 76,
+      "accuracy": 0.8444444444444444,
+      "macro_f1": 0.8678206136900078,
+      "log_loss": 0.3422326445579529,
+      "per_class_recall": {
+        "Matang": 0.8275862068965517,
+        "Mentah": 0.7906976744186046,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.7741935483870968,
+        "Mentah": 0.8292682926829268,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          24,
+          5,
+          0
+        ],
+        [
+          9,
+          34,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_65clean_1view": {
+      "n": 65,
+      "correct": 65,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "log_loss": 0.112692691385746,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 1.0,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 1.0,
+        "Mentah": 1.0,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          19,
+          0,
+          0
+        ],
+        [
+          0,
+          28,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_65clean_3view": {
+      "n": 65,
+      "correct": 65,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "log_loss": 0.1106698215007782,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 1.0,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 1.0,
+        "Mentah": 1.0,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          19,
+          0,
+          0
+        ],
+        [
+          0,
+          28,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "indo_test_42dedup_1view": {
+      "n": 42,
+      "correct": 42,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "log_loss": 0.10919235646724701,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 1.0,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 1.0,
+        "Mentah": 1.0,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          13,
+          0,
+          0
+        ],
+        [
+          0,
+          17,
+          0
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ]
+    },
+    "indo_test_42dedup_3view": {
+      "n": 42,
+      "correct": 42,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "log_loss": 0.1101742833852768,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 1.0,
+        "TerlaluMatang": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 1.0,
+        "Mentah": 1.0,
+        "TerlaluMatang": 1.0
+      },
+      "matrix": [
+        [
+          13,
+          0,
+          0
+        ],
+        [
+          0,
+          17,
+          0
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ]
+    },
+    "gery17_all_1view": {
+      "n": 80,
+      "correct": 56,
+      "accuracy": 0.7,
+      "macro_f1": 0.7056737588652482,
+      "log_loss": 0.7766368985176086,
+      "per_class_recall": {
+        "Matang": 0.875,
+        "Mentah": 0.525
+      },
+      "per_class_f1": {
+        "Matang": 0.7446808510638298,
+        "Mentah": 0.6666666666666666
+      },
+      "matrix": [
+        [
+          35,
+          2,
+          3
+        ],
+        [
+          19,
+          21,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "gery17_all_3view": {
+      "n": 80,
+      "correct": 59,
+      "accuracy": 0.7375,
+      "macro_f1": 0.7304622547389424,
+      "log_loss": 0.8036623001098633,
+      "per_class_recall": {
+        "Matang": 0.95,
+        "Mentah": 0.525
+      },
+      "per_class_f1": {
+        "Matang": 0.7835051546391752,
+        "Mentah": 0.6774193548387096
+      },
+      "matrix": [
+        [
+          38,
+          1,
+          1
+        ],
+        [
+          19,
+          21,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "mega_holdout_1view": {
+      "n": 33,
+      "correct": 32,
+      "accuracy": 0.9696969696969697,
+      "macro_f1": 0.9686609686609686,
+      "log_loss": 0.19689762592315674,
+      "per_class_recall": {
+        "Matang": 0.9285714285714286,
+        "Mentah": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9629629629629629,
+        "Mentah": 0.9743589743589743
+      },
+      "matrix": [
+        [
+          13,
+          1,
+          0
+        ],
+        [
+          0,
+          19,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "mega_holdout_3view": {
+      "n": 33,
+      "correct": 32,
+      "accuracy": 0.9696969696969697,
+      "macro_f1": 0.9686609686609686,
+      "log_loss": 0.18831658363342285,
+      "per_class_recall": {
+        "Matang": 0.9285714285714286,
+        "Mentah": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 0.9629629629629629,
+        "Mentah": 0.9743589743589743
+      },
+      "matrix": [
+        [
+          13,
+          1,
+          0
+        ],
+        [
+          0,
+          19,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "truports_holdout_1view": {
+      "n": 14,
+      "correct": 14,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "log_loss": 0.11714402586221695,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 1.0,
+        "Mentah": 1.0
+      },
+      "matrix": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "truports_holdout_3view": {
+      "n": 14,
+      "correct": 14,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "log_loss": 0.11634057760238647,
+      "per_class_recall": {
+        "Matang": 1.0,
+        "Mentah": 1.0
+      },
+      "per_class_f1": {
+        "Matang": 1.0,
+        "Mentah": 1.0
+      },
+      "matrix": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "tflite_path": "training\\v4\\v4_track2_multiroboflow_effnetv2b0_soup_fp16.tflite",
+    "size_mb": 12.627088,
+    "latency_ms_1view": 9.07351249952626,
+    "max_diff_keras_vs_tflite": 0.00016641616821289062
+  }
+}

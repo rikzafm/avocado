@@ -1,0 +1,184 @@
+{
+  "tensorflow": "2.22.0",
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "sha256": {
+    "avocado_indonesia_fp16.tflite": "3deb0e874e4ac820ebc915f866b0df4a5c9a6cdfd9ca9401f43d3759426c2654",
+    "candidate_fp16.tflite": "300ad3c8f3b9ba795601e84bc1aa8255be510ee67e257021583c376b8f38e4e9",
+    "candidate.keras": "153d53d90b7db79197388b8b532cc1b30653f7557d47a5218ca5b6fcfe16b554",
+    "Avocado Model.zip": "7afaa6a47dcd9da8e0f17cdeeafed20400956be0e00ce0c100b746a71b6fd7ab",
+    "manifest.csv": "ac8e9f20f8f252ac94015c32a600705539a3b58f3eb83c568c7659336b772744"
+  },
+  "baseline_ms_per_view": 2.1825929629644465,
+  "candidate_ms_per_view": 1.1079725926080115,
+  "original_keras_1": {
+    "accuracy": 0.8,
+    "macro_f1": 0.8246753246753246,
+    "matrix": [
+      [
+        19,
+        10,
+        0
+      ],
+      [
+        8,
+        35,
+        0
+      ],
+      [
+        0,
+        0,
+        18
+      ]
+    ]
+  },
+  "original_keras_3": {
+    "accuracy": 0.8555555555555555,
+    "macro_f1": 0.8682277783401379,
+    "matrix": [
+      [
+        21,
+        8,
+        0
+      ],
+      [
+        4,
+        38,
+        1
+      ],
+      [
+        0,
+        0,
+        18
+      ]
+    ]
+  },
+  "baseline_1": {
+    "accuracy": 0.8,
+    "macro_f1": 0.8246753246753246,
+    "matrix": [
+      [
+        19,
+        10,
+        0
+      ],
+      [
+        8,
+        35,
+        0
+      ],
+      [
+        0,
+        0,
+        18
+      ]
+    ]
+  },
+  "baseline_3": {
+    "accuracy": 0.8555555555555555,
+    "macro_f1": 0.8682277783401379,
+    "matrix": [
+      [
+        21,
+        8,
+        0
+      ],
+      [
+        4,
+        38,
+        1
+      ],
+      [
+        0,
+        0,
+        18
+      ]
+    ]
+  },
+  "candidate_keras_1": {
+    "accuracy": 0.8222222222222222,
+    "macro_f1": 0.8460304731355253,
+    "matrix": [
+      [
+        21,
+        8,
+        0
+      ],
+      [
+        8,
+        35,
+        0
+      ],
+      [
+        0,
+        0,
+        18
+      ]
+    ]
+  },
+  "candidate_keras_3": {
+    "accuracy": 0.8222222222222222,
+    "macro_f1": 0.8476190476190476,
+    "matrix": [
+      [
+        22,
+        7,
+        0
+      ],
+      [
+        9,
+        34,
+        0
+      ],
+      [
+        0,
+        0,
+        18
+      ]
+    ]
+  },
+  "candidate_fp16_1": {
+    "accuracy": 0.8222222222222222,
+    "macro_f1": 0.8460304731355253,
+    "matrix": [
+      [
+        21,
+        8,
+        0
+      ],
+      [
+        8,
+        35,
+        0
+      ],
+      [
+        0,
+        0,
+        18
+      ]
+    ]
+  },
+  "candidate_fp16_3": {
+    "accuracy": 0.8222222222222222,
+    "macro_f1": 0.8460304731355253,
+    "matrix": [
+      [
+        21,
+        8,
+        0
+      ],
+      [
+        8,
+        35,
+        0
+      ],
+      [
+        0,
+        0,
+        18
+      ]
+    ]
+  },
+  "agreement": 88,
+  "app_checked": 90
+}

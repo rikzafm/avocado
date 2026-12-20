@@ -1,0 +1,98 @@
+name: Build and Release Desktop App
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag (e.g. v1.0.0)'
+        required: false
+        default: 'v1.0.0'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Build ${{ matrix.platform }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            platform: windows
+          - os: macos-latest
+            platform: macos
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install Electron dependencies
+        working-directory: electron
+        run: npm install --no-audit --no-fund
+
+      - name: Build Windows installer (.exe)
+        if: matrix.platform == 'windows'
+        working-directory: electron
+        run: npx electron-builder --win --x64 --publish never
+
+      - name: Build macOS disk image (.dmg)
+        if: matrix.platform == 'macos'
+        working-directory: electron
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+        run: npx electron-builder --mac --arm64 --publish never
+
+      - name: List built installers
+        shell: bash
+        run: ls -lh electron/dist/
+
+      - name: Upload release artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: alpukat-scan-${{ matrix.platform }}
+          path: |
+            electron/dist/*.exe
+            electron/dist/*.dmg
+          if-no-files-found: error
+
+  release:
+    name: Publish GitHub Release
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download built artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: release-assets
+          merge-multiple: true
+
+      - name: List release assets
+        run: ls -lh release-assets/
+
+      - name: Create or update GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG_NAME: ${{ github.ref_type == 'tag' && github.ref_name || inputs.tag || 'v1.0.0' }}
+        run: |
+          if gh release view "$TAG_NAME" >/dev/null 2>&1; then
+            gh release upload "$TAG_NAME" release-assets/* --clobber
+          else
+            gh release create "$TAG_NAME" release-assets/* \
+              --title "Alpukat Scan $TAG_NAME" \
+              --notes "Desktop release of **Alpukat Scan** powered by the **V4 EfficientNetV2B2 (Track 2 Multi-Roboflow Soup)** model.
+
+          ### Highlights
+          - Offline desktop app for Windows (\`.exe\`) and macOS (\`.dmg\`) — no Python installation required.
+          - Upgraded V4 EfficientNetV2B2 model (87.78% official test set, 96.97%–100% external holdout accuracy, +10.4% Matang recall).
+          - Local SQLite scan history with preview images and label corrections."
+          fi
