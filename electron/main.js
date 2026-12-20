@@ -12,6 +12,20 @@ let mainWindow = null;
 let httpServer = null;
 let serverUrl = null;
 
+function resolveDbPath() {
+  if (process.env.PORTABLE_EXECUTABLE_DIR) {
+    try {
+      const portableDataDir = path.join(process.env.PORTABLE_EXECUTABLE_DIR, 'alpukat-scan-data');
+      fs.mkdirSync(portableDataDir, { recursive: true });
+      fs.accessSync(portableDataDir, fs.constants.W_OK);
+      return path.join(portableDataDir, 'history.sqlite3');
+    } catch (_) {
+      // Fall back to standard OS userData directory if portable folder is read-only.
+    }
+  }
+  return path.join(app.getPath('userData'), 'history.sqlite3');
+}
+
 function resolveResources() {
   const base = app.isPackaged ? process.resourcesPath : path.join(__dirname, '..');
   return {
@@ -19,7 +33,7 @@ function resolveResources() {
     modelPath: path.join(base, 'model', 'avocado_indonesia_v4.onnx'),
     labelsPath: path.join(base, 'model', 'labels.txt'),
     schemaPath: path.join(base, 'schema.sql'),
-    dbPath: path.join(app.getPath('userData'), 'history.sqlite3'),
+    dbPath: resolveDbPath(),
   };
 }
 

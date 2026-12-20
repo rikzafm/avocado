@@ -67,16 +67,25 @@
           "arch": [
             "x64"
           ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
         }
       ],
-      "icon": "build/icon.ico",
-      "artifactName": "Alpukat-Scan-${version}-Setup.exe"
+      "icon": "build/icon.ico"
     },
     "nsis": {
+      "artifactName": "Alpukat-Scan-${version}-Setup.exe",
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true
+    },
+    "portable": {
+      "artifactName": "Alpukat-Scan-${version}-Portable.exe"
     },
     "mac": {
       "category": "public.app-category.utilities",
@@ -87,9 +96,15 @@
           "arch": [
             "arm64"
           ]
+        },
+        {
+          "target": "zip",
+          "arch": [
+            "arm64"
+          ]
         }
       ],
-      "artifactName": "Alpukat-Scan-${version}-${arch}.dmg",
+      "artifactName": "Alpukat-Scan-${version}-${arch}.${ext}",
       "identity": null
     },
     "dmg": {

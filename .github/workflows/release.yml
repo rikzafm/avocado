@@ -40,19 +40,21 @@ jobs:
         working-directory: electron
         run: npm install --no-audit --no-fund
 
-      - name: Build Windows installer (.exe)
+      - name: Build Windows installer and portable (.exe)
         if: matrix.platform == 'windows'
         working-directory: electron
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
         run: npx electron-builder --win --x64 --publish never
 
-      - name: Build macOS disk image (.dmg)
+      - name: Build macOS disk image (.dmg) and portable app (.zip)
         if: matrix.platform == 'macos'
         working-directory: electron
         env:
           CSC_IDENTITY_AUTO_DISCOVERY: 'false'
         run: npx electron-builder --mac --arm64 --publish never
 
-      - name: List built installers
+      - name: List built artifacts
         shell: bash
         run: ls -lh electron/dist/
 
@@ -63,6 +65,7 @@ jobs:
           path: |
             electron/dist/*.exe
             electron/dist/*.dmg
+            electron/dist/*.zip
           if-no-files-found: error
 
   release:
